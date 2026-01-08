@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cafenea cu Poezie - Cafea de specialitate & poezie în București</title>
+    <meta name="description" content="Cafenea cu Poezie - un loc liniștit unde cafeaua de specialitate se întâlnește cu poezia. Atmosferă caldă, evenimente culturale și cafea excelentă.">
+    <meta name="keywords" content="cafenea, cafea specialitate, poezie, evenimente culturale, București">
+    
+    <!-- Open Graph -->
+    <meta property="og:title" content="Cafenea cu Poezie - Cafea de specialitate & poezie">
+    <meta property="og:description" content="Un loc liniștit unde cafeaua de specialitate se întâlnește cu poezia.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://cafeneacupoezie.ro">
+    
+    <!-- Favicon placeholder -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>☕</text></svg>">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <a href="index.html" class="logo">Cafenea cu Poezie</a>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Acasă</a></li>
+                    <li><a href="about.html">Despre</a></li>
+                    <li><a href="menu.html">Meniu</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero reveal">
+            <h1>Cafenea cu Poezie</h1>
+            <p class="subtitle">Unde fiecare ceașcă spune o poveste<br>Și fiecare vers găsește un refugiu</p>
+            <p>Un loc liniștit unde cafeaua de specialitate se întâlnește cu poezia. Veniți să vă bucurați de o atmosferă caldă și primitoare, perfectă pentru relaxare și inspirație.</p>
+            <div class="hero-buttons">
+                <a href="menu.html">Vezi meniul</a>
+                <a href="#locatie">Vezi locația</a>
+            </div>
+        </section>
+
+        <section class="cards-section reveal">
+            <h2>Descoperă experiența noastră</h2>
+            <div class="cards-grid">
+                <div class="card">
+                    <img src="assets/img/cafea-specialitate.jpg" alt="Cafea de specialitate" loading="lazy" width="400" height="220">
+                    <h3>Cafea de specialitate</h3>
+                    <p>Selectăm și prăjim boabele de cafea cu grijă, pentru a vă oferi arome unice și experiențe memorabile.</p>
+                </div>
+                <div class="card">
+                    <img src="assets/img/atmosfera-linistita.jpg" alt="Atmosferă liniștită" loading="lazy" width="400" height="220">
+                    <h3>Atmosferă liniștită</h3>
+                    <p>Un spațiu confortabil unde puteți citi, lucra sau pur și simplu să vă bucurați de momentul prezent.</p>
+                </div>
+                <div class="card">
+                    <img src="assets/img/poezie-cultura.jpg" alt="Poezie și cultură" loading="lazy" width="400" height="220">
+                    <h3>Poezie și cultură</h3>
+                    <p>Organizăm evenimente culturale și sesiuni de lectură, transformând cafeneaua într-un centru de inspirație.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="recomandari" class="recomandari-section reveal">
+            <h2>Recomandări din meniu</h2>
+            <div class="carousel-container">
+                <div class="carousel-wrapper" id="carousel">
+                    <!-- Carousel items will be added by JS -->
+                </div>
+                <div class="carousel-controls">
+                    <button class="carousel-btn" id="carouselPrev" aria-label="Produs anterior">‹</button>
+                    <button class="carousel-btn" id="carouselNext" aria-label="Produs următor">›</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="poezia-zilei" class="poezia-section reveal">
+            <h2>Poezia zilei</h2>
+            <div class="poezia-content">
+                <div class="poezia-text" id="poeziaText"></div>
+                <div class="poezia-author" id="poeziaAuthor"></div>
+                <button class="poezia-btn" id="poeziaBtn">Alt vers</button>
+            </div>
+        </section>
+
+        <section id="evenimente" class="evenimente-section reveal">
+            <h2>Evenimente</h2>
+            <div class="evenimente-grid">
+                <div class="eveniment-card">
+                    <h3>Seară de poezie</h3>
+                    <div class="eveniment-date">Vineri, 20:00</div>
+                    <p>O seară dedicată poeziei, unde poeți și iubitori de versuri se întâlnesc pentru a-și împărtăși creațiile într-un mediu intim și primitor.</p>
+                    <span class="eveniment-badge">Intrare liberă</span>
+                </div>
+                <div class="eveniment-card">
+                    <h3>Lectură & cafea</h3>
+                    <div class="eveniment-date">Sâmbătă, 11:00</div>
+                    <p>Un club de lectură relaxat unde discutăm despre cărți, idei și inspirație, în timp ce savurăm o cafea excelentă.</p>
+                    <span class="eveniment-badge">Intrare liberă</span>
+                </div>
+                <div class="eveniment-card">
+                    <h3>Atelier de scris</h3>
+                    <div class="eveniment-date">Duminică, 15:00</div>
+                    <p>Workshop-uri practice de scriere creativă pentru începători și avansați, conduse de scriitori experimentați.</p>
+                    <span class="eveniment-badge">Rezervare necesară</span>
+                </div>
+            </div>
+            <p style="text-align: center; margin-top: 2rem;">
+                <a href="contact.html" style="color: var(--primary); text-decoration: underline;">Scrie-ne pentru programări</a>
+            </p>
+        </section>
+
+        <section id="galerie" class="galerie-section reveal">
+            <h2>Galerie</h2>
+            <div class="galerie-grid" id="galerieGrid">
+                <!-- Gallery items will be added by JS -->
+            </div>
+        </section>
+
+        <section id="locatie" class="reveal">
+            <h2>Program & Locație</h2>
+            <p><strong>Program:</strong> Luni - Duminică: 08:00 - 20:00</p>
+            <p><strong>Locație:</strong> (de completat cu adresa reală)</p>
+            <p>Vă așteptăm cu drag să vă bucurați de o cafea excelentă într-un mediu plin de poezie și inspirație.</p>
+            
+            <div class="maps-container">
+                <!-- TODO: Înlocuiește src-ul iframe-ului de mai jos cu linkul real de la Google Maps -->
+                <!-- Exemplu: https://www.google.com/maps/embed?pb=... -->
+                <iframe 
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2848.0!2d26.0!3d44.0!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNDTCsDAwJzAwLjAiTiAyNsKwMDAnMDAuMCJF!5e0!3m2!1sro!2sro!4v1234567890"
+                    allowfullscreen=""
+                    loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade"
+                    title="Locația Cafenea cu Poezie">
+                </iframe>
+            </div>
+            <a href="https://www.google.com/maps" target="_blank" rel="noopener noreferrer" class="maps-link">Deschide în Google Maps</a>
+        </section>
+    </main>
+
+    <!-- Modal pentru detalii produs -->
+    <div class="modal-overlay" id="productModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+        <div class="modal-content">
+            <button class="modal-close" id="modalClose" aria-label="Închide">×</button>
+            <div class="modal-body" id="modalBody">
+                <!-- Content added by JS -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Lightbox pentru galerie -->
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Galerie foto">
+        <button class="lightbox-close" id="lightboxClose" aria-label="Închide">×</button>
+        <button class="lightbox-nav lightbox-prev" id="lightboxPrev" aria-label="Imaginea anterioară">‹</button>
+        <div class="lightbox-content">
+            <img id="lightboxImage" src="" alt="">
+        </div>
+        <button class="lightbox-nav lightbox-next" id="lightboxNext" aria-label="Imaginea următoare">›</button>
+    </div>
+
+    <footer>
+        <div class="footer-content">
+            <p><strong>Cafenea cu Poezie</strong></p>
+            <p>Cafea de specialitate & poezie</p>
+            <div class="social-links">
+                <a href="#">Facebook</a>
+                <a href="#">Instagram</a>
+                <a href="#">Twitter</a>
+            </div>
+        </div>
+    </footer>
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "CafeOrCoffeeShop",
+        "name": "Cafenea cu Poezie",
+        "description": "Cafenea cu cafea de specialitate și evenimente culturale",
+        "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "(de completat cu adresa reală)",
+            "addressLocality": "București",
+            "addressCountry": "RO"
+        },
+        "openingHours": "Mo-Su 08:00-20:00",
+        "telephone": "(de completat cu numărul real)",
+        "email": "(de completat cu email-ul real)",
+        "servesCuisine": "Cafea de specialitate",
+        "priceRange": "$$"
+    }
+    </script>
+
+    <script src="assets/js/script.js"></script>
+</body>
+</html>

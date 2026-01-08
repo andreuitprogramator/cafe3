@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Cafenea cu Poezie | Programează-te sau scrie-ne</title>
+    <meta name="description" content="Contactează-ne la Cafenea cu Poezie. Program, locație, telefon și email. Trimite-ne un mesaj pentru rezervări sau întrebări.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <a href="index.html" class="logo">Cafenea cu Poezie</a>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Acasă</a></li>
+                    <li><a href="about.html">Despre</a></li>
+                    <li><a href="menu.html">Meniu</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <h1>Contact</h1>
+
+        <section class="contact-info">
+            <h2>Informații de contact</h2>
+            <p><strong>Adresă:</strong> (de completat cu adresa reală), București, România</p>
+            <p><strong>Program:</strong> Luni - Duminică: 08:00 - 20:00</p>
+            <p><strong>Telefon:</strong> <a href="tel:+40123456789" class="contact-icon">+40 123 456 789 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg></a></p>
+            <p><strong>Email:</strong> <a href="mailto:contact@cafeneacupoezie.ro" class="contact-icon">contact@cafeneacupoezie.ro <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg></a></p>
+        </section>
+
+        <section class="contact-form">
+            <h2>Trimite-ne un mesaj</h2>
+            <form name="contact" method="POST" data-netlify="true" data-netlify-honeypot="bot-field" action="/thank-you.html">
+                <input type="hidden" name="form-name" value="contact">
+                <p style="display: none;">
+                    <label>Nu completați acest câmp dacă sunteți om: <input name="bot-field" /></label>
+                </p>
+                <div class="form-group">
+                    <label for="nume">Nume</label>
+                    <input type="text" id="nume" name="nume" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="mesaj">Mesaj</label>
+                    <textarea id="mesaj" name="mesaj" required></textarea>
+                </div>
+                <div class="form-group">
+                    <button type="submit">Trimite mesaj</button>
+                </div>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p><strong>Cafenea cu Poezie</strong></p>
+            <p>Cafea de specialitate & poezie</p>
+            <div class="social-links">
+                <a href="#">Facebook</a>
+                <a href="#">Instagram</a>
+                <a href="#">Twitter</a>
+            </div>
+        </div>
+    </footer>
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "ContactPage",
+        "name": "Contact Cafenea cu Poezie",
+        "description": "Contactează-ne pentru rezervări, întrebări sau programări"
+    }
+    </script>
+
+    <script src="assets/js/script.js"></script>
+</body>
+</html>
